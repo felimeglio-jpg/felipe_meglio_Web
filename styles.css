@@ -1,0 +1,135 @@
+/* Estilos generales y tipografía de Google Fonts */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Barra de navegación superior */
+nav {
+    background-color: #1e293b;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style: none; /* Saca los puntitos de la lista */
+    display: flex;    /* Pone los links uno al lado del otro */
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none; /* Saca el subrayado */
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #38bdf8; /* Cambia de color al pasar el mouse */
+}
+
+/* Encabezado con foto redonda */
+header {
+    text-align: center;
+    background-color: #ffffff;
+    max-width: 800px;
+    margin: 30px auto 20px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover; /* Evita que la foto se deforme */
+    border-radius: 50%; /* Hace la foto circular */
+    border: 4px solid #1e293b;
+}
+
+header h1 {
+    margin: 15px 0 5px 0;
+    color: #1e293b;
+}
+
+/* Secciones principales (Experiencia y Habilidades) */
+main {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px 30px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #1e293b;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+h2 i {
+    color: #0284c7; /* Color celeste para los íconos */
+    margin-right: 8px;
+}
+
+section ul li {
+    margin-bottom: 10px;
+}
+/* Estilos para los botones y la info desplegable (Fase 2) */
+.btn-detalle {
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    margin-left: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+}
+
+.btn-detalle:hover {
+    background-color: #0369a1;
+}
+
+.info-oculta {
+    display: none; /* Arranca escondido hasta que hagan clic */
+    background-color: #f8fafc;
+    border-left: 3px solid #0284c7;
+    padding: 10px 15px;
+    margin-top: 8px;
+    border-radius: 0 5px 5px 0;
+    font-size: 0.95rem;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1e293b;
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+/* Estilo prolijo para la lista de contacto */
+#contacto ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#contacto i {
+    color: #0284c7;
+    margin-right: 8px;
+    width: 18px;
+}

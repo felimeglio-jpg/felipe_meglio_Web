@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Tu Nombre Ficticio</title>
+
+    <!-- 1. Google Fonts (Tipografía Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- 2. Font Awesome (Librería para los íconos) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- 3. Conexión con tu archivo de estilos -->
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <!-- 1. BARRA DE NAVEGACIÓN CON LINKS ANCLA -->
+    <!-- El href="#experiencia" busca más abajo la sección que tenga id="experiencia" -->
+    <nav>
+        <ul>
+            <li><a href="#datos-personales">Datos Personales</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#idiomas">Idiomas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- 2. ENCABEZADO CON FOTO DE PERFIL -->
+    <header id="datos-personales">
+        <img src="perfil.jpg" alt="Foto de perfil" width="150">
+        <h1>Felipe Meglio Polimante</h1>
+        <p>Analista de Datos 
+           Diseñador Grafico y Web</p>
+    </header>
+
+    <!-- 3. CONTENIDO PRINCIPAL CON LISTAS DESORDENADAS (<ul>) -->
+    <main>
+        <section id="sobre-mi">
+            <h2><i class="fa-solid fa-user"></i> Sobre mí</h2>
+            <p>Profesional proactivo con orientación a resultados y facilidad para el trabajo en equipo. Busco seguir desarrollándome en proyectos desafiantes aportando organización, creatividad y resolución de problemas.</p>
+        </section>
+
+        <section id="experiencia">
+            <h2><i class="fa-solid fa-briefcase"></i> Experiencia Laboral</h2>
+            <ul>
+                <li>
+                    <strong>Estudio Creativo Sur (2022 - Actualidad):</strong> Analista / Puesto principal.
+                    <button class="btn-detalle" onclick="alternarDetalle('detalle-1', this)">Ver tareas</button>
+                    <p id="detalle-1" class="info-oculta">
+                        • Coordinación diaria de reportes y seguimiento de métricas.<br>
+                        • Comunicación directa con clientes y resolución de incidencias.
+                    </p>
+                </li>
+                <li>
+                    <strong>Imprenta Rápida (2019 - 2022):</strong> Asistente / Puesto anterior.
+                    <button class="btn-detalle" onclick="alternarDetalle('detalle-2', this)">Ver tareas</button>
+                    <p id="detalle-2" class="info-oculta">
+                        • Carga de datos, control de documentación y soporte administrativo.<br>
+                        • Optimización de planillas de control interno.
+                    </p>
+                </li>
+            </ul>
+        </section>
+
+        <section id="habilidades">
+            <h2><i class="fa-solid fa-graduation-cap"></i> Habilidades y Formación</h2>
+            <ul>
+                <li>Licenciatura en Diseño - Universidad de Buenos Aires</li>
+                <li>Adobe Photoshop e Ilustrador</li>
+                <li>HTML y CSS básico</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN IDIOMAS -->
+        <section id="idiomas">
+            <h2><i class="fa-solid fa-language"></i> Idiomas</h2>
+            <ul>
+                <li><strong>Español:</strong> Nativo</li>
+                <li><strong>Inglés:</strong> Intermedio (B1/B2) - Lectura técnica y conversación fluida</li>
+            </ul>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto">
+            <h2><i class="fa-solid fa-address-book"></i> Contacto</h2>
+            <ul>
+                <li><i class="fa-solid fa-envelope"></i> <strong>Email:</strong> felimeglio@gmail.com</li>
+                <li><i class="fa-solid fa-phone"></i> <strong>Teléfono:</strong> +54 9 11 4567-8910</li>
+                <li><i class="fa-solid fa-location-dot"></i> <strong>Ubicación:</strong> Buenos Aires, Argentina</li>
+            </ul>
+        </section>
+
+    </main>
+<footer>
+        <p>© 2026 - Currículum Vitae | Creado como proyecto final</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</body>
+</html>
